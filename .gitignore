@@ -1,2 +1,6 @@
 key.dat
 .key
+# Python bytecode (may embed secrets)
+__pycache__/
+*.pyc
+.env
